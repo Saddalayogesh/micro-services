@@ -27,7 +27,7 @@ server:
   port: 8081
 
 jwt:
-  secret: mySecretKeyForJwtTokenGeneration123456789
+  secret: trainingmug-secret-key
   validity:
     accessToken: 3600000
     refreshToken: 86400000
